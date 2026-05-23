@@ -1,0 +1,28 @@
+{
+    "name": "ecoforecast-ai",
+    "version": "1.0.0",
+    "description": "Renewable Energy Prediction App",
+    "main": "index.js",
+    "scripts": {
+        "android": "npx cap open android",
+        "sync": "npx cap sync",
+        "build": "echo 'Static files ready'",
+        "copy": "npx cap copy android"
+    },
+    "keywords": [
+        "energy",
+        "prediction",
+        "AI",
+        "renewable"
+    ],
+    "author": "University of Livingstonia - AI Group 4",
+    "license": "MIT",
+    "dependencies": {
+        "@capacitor/android": "^6.0.0",
+        "@capacitor/core": "^6.0.0",
+        "@capacitor/geolocation": "^6.1.0"
+    },
+    "devDependencies": {
+        "@capacitor/cli": "^6.0.0"
+    }
+}

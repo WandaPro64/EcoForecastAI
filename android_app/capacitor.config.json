@@ -1,0 +1,17 @@
+{
+  "appId": "com.ecoforecast.ai",
+  "appName": "EcoForecast AI",
+  "webDir": "www",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#1a1a2e",
+      "showSpinner": true,
+      "androidSpinnerStyle": "large",
+      "spinnerColor": "#4e54c8"
+    }
+  },
+  "android": {
+    "minWebViewVersion": 55
+  }
+}
